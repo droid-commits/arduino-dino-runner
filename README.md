@@ -96,3 +96,11 @@ The Arduino `millis()` function is used to control jumping and obstacle movement
 İpek Koçak
 
 Electrical and Electronics Engineering Student, Bilkent University
+
+## Circuit Diagram
+
+![Circuit Diagram](hardware/circuit_diagram.png)
+
+## Project Images
+
+![Gameplay](images/gameplay.jpg)
