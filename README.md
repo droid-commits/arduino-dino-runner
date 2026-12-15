@@ -101,6 +101,4 @@ Electrical and Electronics Engineering Student, Bilkent University
 
 ![Circuit Diagram](hardware/circuit_diagram.png)
 
-## Project Images
 
-![Gameplay](images/gameplay.jpg)
